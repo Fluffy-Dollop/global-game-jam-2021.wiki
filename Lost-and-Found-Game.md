@@ -1,4 +1,4 @@
-# Instructions
+# Development Setup Instructions
 
 1. Make sure you have git installed locally. https://git-scm.com/downloads
   - Note: Windows will come with something called "Git Bash" and it's great to use for local development repo management.
