@@ -42,17 +42,23 @@ Then use the following configuration for your unity instances under the Networki
 
 ## Server 
 Connect Address: your public IP address
+
 Connect Port: 7777
+
 Server Listen Port: 7777
 
 ## Client
 Connect Address: your public IP address
+
 Connect Port: 7777
 
 Under Network Mode: 
+
 Is Host: Unchecked
 
 ## For both
 Use MLAPI Relay: Checked
+
 MLAPI Relay Address: your public IP address
+
 MLAPI Relay Port: Whatever your external port forwarding port is on your firewall
