@@ -55,4 +55,4 @@ Is Host: Unchecked
 ## For both
 Use MLAPI Relay: Checked
 MLAPI Relay Address: your public IP address
-MLAPI Relay Port: your
+MLAPI Relay Port: Whatever your external port forwarding port is on your firewall
