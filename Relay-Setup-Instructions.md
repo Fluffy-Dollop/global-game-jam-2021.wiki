@@ -38,5 +38,21 @@ The server will advertise on all IP addresses on your machine using port 8888, m
 
 If you want to port forward from a public IP address outside your NAT, please go to your firewall and port forward from an external IP and port to your networked IP address at port 8888. And make sure your windows firewall rules accept traffic from this port as well.
 
+Then use the following configuration for your unity instances under the NetworkingManager:
 
+## Server 
+Connect Address: your public IP address
+Connect Port: 7777
+Server Listen Port: 7777
 
+## Client
+Connect Address: your public IP address
+Connect Port: 7777
+
+Under Network Mode: 
+Is Host: Unchecked
+
+## For both
+Use MLAPI Relay: Checked
+MLAPI Relay Address: your public IP address
+MLAPI Relay Port: your
